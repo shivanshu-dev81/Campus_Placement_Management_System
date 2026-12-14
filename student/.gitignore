@@ -1,0 +1,18 @@
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local environment files
+.env
+
+# Database backups
+*.sql.bak
